@@ -5,3 +5,6 @@ logs/
 backups/
 .env
 evidence/
+__pycache__/
+.pytest_cache/
+audit.*
