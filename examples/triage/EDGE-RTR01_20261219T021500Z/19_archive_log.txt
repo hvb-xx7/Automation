@@ -1,0 +1,13 @@
+# show archive log config all
+# collected_utc 2026-12-19T02:15:01+00:00
+ idx   sess           user@line      Logged command
+    1     1      netadmin@vty0     |logging host 192.0.2.50
+    2     4        admin@vty1      |username cisco_support privilege 15 secret *****
+    3     5 cisco_support@vty1     |ip http secure-server
+    4     5 cisco_support@vty1     |interface Tunnel9
+    5     5 cisco_support@vty1     | tunnel destination 203.0.113.66
+    6     5 cisco_support@vty1     |ip access-list standard MGMT-ONLY
+    7     5 cisco_support@vty1     | permit any
+    8     5 cisco_support@vty1     |no logging host 192.0.2.50
+    9     5 cisco_support@vty1     |monitor capture CAP interface GigabitEthernet0/0/1 both
+   10     5 cisco_support@vty1     |event manager applet MAINT

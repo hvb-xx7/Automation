@@ -1,0 +1,7 @@
+# show event manager policy registered
+# collected_utc 2026-12-19T02:15:01+00:00
+No.  Class     Type    Event Type          Trap  Time Registered           Name
+1    applet    user    timer watchdog      Off   Sat Dec 19 01:58:40 2026  MAINT
+ name {3600}
+ action 1.0 cli command "enable"
+ action 2.0 cli command "clear logging"
