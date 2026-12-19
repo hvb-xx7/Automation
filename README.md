@@ -16,6 +16,8 @@ These tools cover the full loop: harden, watch for changes, and investigate when
 All four share one ruleset (`netsec_rules.py`) mapped to MITRE ATT&CK for Network Devices, and a
 [playbook](docs/network-device-compromise-playbook.md) ties them together.
 
+**Why these tools, and how attackers get around logs, AAA and backups:** see [docs/why-these-tools.md](docs/why-these-tools.md).
+
 ```mermaid
 flowchart LR
     D[Devices] -->|collect / backup| P[cisco_push_config.py]
