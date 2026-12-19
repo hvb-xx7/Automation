@@ -1,5 +1,8 @@
 # Why these tools exist
 
+**In short:** an attacker on a router can switch off its logs, so the SIEM stops seeing anything.
+These tools read the router's real configuration and state directly, so they still see what changed.
+
 This page explains the reasoning behind the repository: the blind spot it addresses, how an attacker on a
 router or switch gets around the usual controls, and which tool catches what.
 
