@@ -1,0 +1,5 @@
+# show ip arp
+# collected_utc 2026-12-19T02:15:01+00:00
+Protocol  Address          Age (min)  Hardware Addr   Type   Interface
+Internet  192.0.2.25             2   0050.56aa.0101  ARPA   GigabitEthernet0/0/1
+Internet  198.51.100.254         0   0050.56aa.0fe0  ARPA   GigabitEthernet0/0/0

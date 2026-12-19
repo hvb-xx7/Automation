@@ -1,0 +1,54 @@
+# show running-config
+# collected_utc 2026-12-19T02:15:01+00:00
+Building configuration...
+
+Current configuration : 1642 bytes
+!
+! Last configuration change at 02:01:44 UTC Sat Dec 19 2026 by cisco_support
+!
+version 17.9
+service timestamps log datetime msec localtime show-timezone
+service password-encryption
+hostname EDGE-RTR01
+!
+aaa new-model
+aaa authentication login default local
+!
+enable algorithm-type scrypt secret 9 $9$FAKEFAKEFAKEFAKE$FakeHashOnlyForTestingFakeHashOnlyFor
+username cisco_support privilege 15 secret 9 $9$FAKEFAKEFAKEFAKE$FakeHashOnlyForTestingFakeHashOnlyFor
+username admin privilege 15 password 7 0822455D0A16
+username netadmin privilege 15 algorithm-type scrypt secret 9 $9$FAKEFAKEFAKEFAKE$FakeHashOnlyForTestingFakeHashOnlyFor
+!
+archive
+ log config
+  logging enable
+!
+no ip http server
+ip http secure-server
+ip ssh version 2
+!
+interface GigabitEthernet0/0/0
+ ip address 198.51.100.1 255.255.255.0
+interface Tunnel9
+ ip address 10.99.99.1 255.255.255.252
+ tunnel source GigabitEthernet0/0/0
+ tunnel destination 203.0.113.66
+interface GigabitEthernet0/0/1
+ ip address 192.0.2.1 255.255.255.0
+!
+ip route 0.0.0.0 0.0.0.0 198.51.100.254
+ip access-list standard MGMT-ONLY
+ permit 192.0.2.0 0.0.0.255
+ permit any
+ntp server 192.0.2.123
+monitor capture CAP interface GigabitEthernet0/0/1 both
+event manager applet MAINT
+ event timer watchdog time 3600
+ action 1.0 cli command "enable"
+ action 2.0 cli command "clear logging"
+!
+line vty 0 4
+ access-class MGMT-ONLY in
+ transport input ssh
+!
+end

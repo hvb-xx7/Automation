@@ -1,0 +1,7 @@
+# show control-plane host open-ports
+# collected_utc 2026-12-19T02:15:01+00:00
+Active internet connections (servers and established)
+Prot        Local Address      Foreign Address                  Service    State
+ tcp                 *:22                  *:0               SSH-Server   LISTEN
+ tcp                 *:443                 *:0                HTTP CORE   LISTEN
+ udp                 *:161                 *:0                  IP SNMP   LISTEN
