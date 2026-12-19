@@ -7,7 +7,7 @@ backups/
 evidence/
 __pycache__/
 .pytest_cache/
-audit.*
+/audit.*
 /baselines/
 /cases/
 /triage/
