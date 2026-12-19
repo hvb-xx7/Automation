@@ -1,0 +1,4 @@
+# show clock detail
+# collected_utc 2026-12-19T02:15:01+00:00
+*02:15:01.204 UTC Sat Dec 19 2026
+Time source is NTP

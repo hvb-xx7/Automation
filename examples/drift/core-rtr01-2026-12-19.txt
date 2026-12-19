@@ -1,0 +1,52 @@
+===== show running-config @ 2026-12-19T02:14:07+00:00 =====
+! Sample configuration for testing config_drift.py: fictional device, documentation addresses only.
+version 15.7
+service timestamps log datetime msec localtime show-timezone
+service password-encryption
+hostname CORE-RTR01
+!
+aaa new-model
+aaa authentication login default group tacacs+ local
+aaa accounting exec default start-stop group tacacs+
+!
+enable algorithm-type scrypt secret 9 $9$FAKEFAKEFAKEFAKE$FakeHashOnlyForTestingFakeHashOnlyFor
+username cisco_support privilege 15 secret 9 $9$FAKEFAKEFAKEFAKE$FakeHashOnlyForTestingFakeHashOnlyFor
+username netadmin privilege 15 algorithm-type scrypt secret 9 $9$FAKEFAKEFAKEFAKE$FakeHashOnlyForTestingFakeHashOnlyFor
+!
+no ip source-route
+no ip http server
+no cdp run
+ip ssh version 2
+login block-for 120 attempts 5 within 60
+!
+interface GigabitEthernet0/0
+ ip address 198.51.100.1 255.255.255.0
+!
+ip access-list standard MGMT-ONLY
+ permit 192.0.2.0 0.0.0.255
+ permit any
+ip access-list extended EDGE-IN
+ permit ip any any
+!
+ntp server 192.0.2.123
+snmp-server community n0c-ro RO
+interface Tunnel9
+ ip address 10.99.99.1 255.255.255.252
+ tunnel source GigabitEthernet0/0
+ tunnel destination 203.0.113.66
+monitor capture CAP interface GigabitEthernet0/0 both
+event manager applet MAINT
+ event timer watchdog time 3600
+ action 1.0 cli command "enable"
+ action 2.0 cli command "clear logging"
+!
+banner login ^ Authorised access only. Activity is monitored and logged. ^
+!
+line vty 0 4
+ access-class MGMT-ONLY in
+ exec-timeout 10 0
+ transport input ssh
+!
+end
+===== show logging @ 2026-12-19T02:14:09+00:00 =====
+(not used by config_drift)

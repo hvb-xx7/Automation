@@ -1,0 +1,5 @@
+# show users
+# collected_utc 2026-12-19T02:15:01+00:00
+    Line       User       Host(s)              Idle       Location
+*866 vty 0     netadmin   idle                 00:00:00 192.0.2.25
+ 867 vty 1     cisco_support idle              00:03:12 198.51.100.23

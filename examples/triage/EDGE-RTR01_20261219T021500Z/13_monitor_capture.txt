@@ -1,0 +1,11 @@
+# show monitor capture
+# collected_utc 2026-12-19T02:15:01+00:00
+Status Information for Capture CAP
+  Target Type:
+   Interface: GigabitEthernet0/0/1, Direction: BOTH
+   Status : Active
+  Filter Details:
+   Capture all packets
+  Buffer Details:
+   Buffer Type: LINEAR (default)
+   Buffer Size (in MB): 10

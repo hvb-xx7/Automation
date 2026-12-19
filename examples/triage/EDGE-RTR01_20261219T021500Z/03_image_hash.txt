@@ -1,0 +1,4 @@
+# verify /md5 bootflash:c1100-universalk9.17.09.05.SPA.bin
+# collected_utc 2026-12-19T02:15:01+00:00
+........................................Done!
+verify /md5 (bootflash:c1100-universalk9.17.09.05.SPA.bin) = 5f2a9c41d0e7b8836a1c4f0e92d7b3aa

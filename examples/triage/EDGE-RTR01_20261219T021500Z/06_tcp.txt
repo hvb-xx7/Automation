@@ -1,0 +1,5 @@
+# show tcp brief all
+# collected_utc 2026-12-19T02:15:01+00:00
+TCB       Local Address               Foreign Address             (state)
+7F3A1C20  192.0.2.1.22               192.0.2.25.51544            ESTAB
+7F3A2D88  198.51.100.1.22            198.51.100.23.40112         ESTAB
