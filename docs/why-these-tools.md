@@ -99,10 +99,3 @@ The point is that no single layer is enough:
 - **The collector is a target.** The account used for collection should be read-only, separate, and its
   credentials protected; the baselines should be stored outside the devices they describe.
 - **Cisco IOS / IOS-XE only** for now. ASA, NX-OS and FortiOS have other commands and other techniques.
-
-## What I would build next
-
-- Sigma and Splunk rules for the Cisco syslog messages used here (brute force, configuration outside change
-  windows, logging disabled, device gone silent), each tested against sample logs
-- FortiOS support, since FortiGate devices are among the most targeted edge devices
-- A lab (GNS3 / CML) where each attacker technique in the table above is reproduced and detected end to end
