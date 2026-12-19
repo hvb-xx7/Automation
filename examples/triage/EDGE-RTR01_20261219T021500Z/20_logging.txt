@@ -1,0 +1,14 @@
+# show logging
+# collected_utc 2026-12-19T02:15:01+00:00
+Syslog logging: enabled (0 messages dropped, 0 flushes, 0 overruns)
+    Buffer logging:  level debugging, 23 messages logged
+Log Buffer (65536 bytes):
+Dec 19 01:41:02.118 UTC: %SEC_LOGIN-4-LOGIN_FAILED: Login failed [user: admin] [Source: 198.51.100.23] [localport: 22] [Reason: Login Authentication Failed] at 01:41:02 UTC Sat Dec 19 2026
+Dec 19 01:41:09.533 UTC: %SEC_LOGIN-4-LOGIN_FAILED: Login failed [user: admin] [Source: 198.51.100.23] [localport: 22] [Reason: Login Authentication Failed] at 01:41:09 UTC Sat Dec 19 2026
+Dec 19 01:41:15.070 UTC: %SEC_LOGIN-4-LOGIN_FAILED: Login failed [user: cisco] [Source: 198.51.100.23] [localport: 22] [Reason: Login Authentication Failed] at 01:41:15 UTC Sat Dec 19 2026
+Dec 19 01:41:22.904 UTC: %SEC_LOGIN-4-LOGIN_FAILED: Login failed [user: netadmin] [Source: 198.51.100.23] [localport: 22] [Reason: Login Authentication Failed] at 01:41:22 UTC Sat Dec 19 2026
+Dec 19 01:41:30.661 UTC: %SEC_LOGIN-4-LOGIN_FAILED: Login failed [user: admin] [Source: 198.51.100.23] [localport: 22] [Reason: Login Authentication Failed] at 01:41:30 UTC Sat Dec 19 2026
+Dec 19 01:44:51.380 UTC: %SEC_LOGIN-5-LOGIN_SUCCESS: Login Success [user: admin] [Source: 198.51.100.23] [localport: 22] at 01:44:51 UTC Sat Dec 19 2026
+Dec 19 01:46:12.007 UTC: %SYS-5-CONFIG_I: Configured from console by admin on vty1 (198.51.100.23)
+Dec 19 01:52:33.415 UTC: %SEC_LOGIN-5-LOGIN_SUCCESS: Login Success [user: cisco_support] [Source: 198.51.100.23] [localport: 22] at 01:52:33 UTC Sat Dec 19 2026
+Dec 19 02:01:44.250 UTC: %SYS-5-CONFIG_I: Configured from console by cisco_support on vty1 (198.51.100.23)

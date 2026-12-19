@@ -1,0 +1,8 @@
+# show version
+# collected_utc 2026-12-19T02:15:01+00:00
+Cisco IOS XE Software, Version 17.09.05
+Cisco IOS Software [Cupertino], ISR Software (X86_64_LINUX_IOSD-UNIVERSALK9-M), Version 17.9.5, RELEASE SOFTWARE (fc4)
+ROM: 17.3(1r)
+EDGE-RTR01 uptime is 41 weeks, 2 days, 7 hours, 12 minutes
+System image file is "bootflash:c1100-universalk9.17.09.05.SPA.bin"
+cisco C1111-4P (1RU) processor with 1464972K/6147K bytes of memory.

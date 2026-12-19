@@ -1,0 +1,5 @@
+# show ssh
+# collected_utc 2026-12-19T02:15:01+00:00
+Connection Version Mode Encryption  Hmac          State             Username
+0          2.0     IN   aes256-ctr  hmac-sha2-256 Session started   netadmin
+1          2.0     IN   aes256-ctr  hmac-sha2-256 Session started   cisco_support

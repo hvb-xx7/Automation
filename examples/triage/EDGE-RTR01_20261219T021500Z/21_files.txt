@@ -1,0 +1,9 @@
+# dir all-filesystems
+# collected_utc 2026-12-19T02:15:01+00:00
+Directory of bootflash:/
+
+   11  drwx            16384   Mar 3 2026 09:12:40 +00:00  lost+found
+   12  -rw-        612405248   Mar 3 2026 09:20:11 +00:00  c1100-universalk9.17.09.05.SPA.bin
+   13  -rw-        598112256   Jan 14 2025 10:03:55 +00:00  c1100-universalk9.17.06.03a.SPA.bin
+   14  -rw-             2048  Dec 19 2026 01:57:02 +00:00  .maint.tcl
+   15  -rw-             1187   Dec 19 2026 02:01:51 +00:00  pnp-tech-time
