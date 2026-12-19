@@ -1,0 +1,5 @@
+! example: restrict SSH/VTY access to the management subnet
+ip access-list standard 23
+ permit 192.0.2.0 0.0.0.255
+line vty 0 4
+ access-class 23 in
