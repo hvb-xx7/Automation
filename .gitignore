@@ -1,0 +1,7 @@
+devices.txt
+commands.txt
+logs/
+*.log
+backups/
+.env
+evidence/
